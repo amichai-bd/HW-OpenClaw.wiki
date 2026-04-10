@@ -78,6 +78,22 @@ This wiki mirrors the source disciplines at the top level, but it is not meant t
 
 Use the sidebar and the discipline overview pages first.
 
+### GitHub Wiki tab versus this `wiki/` tree
+
+The **versioned source** is this directory on `main`. The **GitHub Wiki** UI is a generated mirror: the on-demand `update-wiki` skill clones the wiki git repository (`*.wiki.git`), replaces its content with the local `wiki/` tree, commits, pushes, and removes the temporary clone.
+
+Prefer editing markdown here through pull requests. Edits made only in the Wiki web editor can be overwritten on the next skill-driven publish.
+
+Publishing runs by explicit agent action through `.codex/skills/update-wiki/scripts/update-wiki.py`. The compatibility wrapper `./bin/wiki-publish` delegates to the same skill script.
+
+To **inspect the live published wiki as a git tree** (optional), from the repository root clone the wiki remote into the ignored folder `HW-OpenClaw-wiki` (see root `.gitignore`):
+
+```sh
+git clone https://github.com/amichai-bd/HW-OpenClaw.wiki.git HW-OpenClaw-wiki
+```
+
+To compare with what the skill would publish from this `wiki/` tree, run `./bin/wiki-publish --dry-run --output /tmp/hw-wiki-publish-preview` and diff against `HW-OpenClaw-wiki`.
+
 ## Main areas
 
 - [rtl](rtl/index.md)

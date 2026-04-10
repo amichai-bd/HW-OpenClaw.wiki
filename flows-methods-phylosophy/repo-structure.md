@@ -55,6 +55,7 @@ For GitHub Wiki browsing, the mirror should stay readable:
 - do not create placeholder landing pages for every deep directory unless they carry real specification content
 - prefer fewer content-bearing pages over many thin `index.md` pages that only restate the tree
 - use `_Sidebar.md` and the main overview pages as the normal navigation surface
+- publish the generated GitHub Wiki mirror on demand through `.codex/skills/update-wiki/`
 
 ## Repository-wide method pages
 
