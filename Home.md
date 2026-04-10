@@ -29,10 +29,10 @@ For a fresh clone:
 
 If you are changing code in a discipline, jump directly to:
 
-- [rtl overview](rtl/index.md)
-- [dv overview](dv/index.md)
-- [fv overview](fv/index.md)
-- [syn overview](syn/index.md)
+- [rtl overview](rtl/rtl.md)
+- [dv overview](dv/dv.md)
+- [fv overview](fv/fv.md)
+- [syn overview](syn/syn.md)
 
 If you are looking for rules rather than structure, use:
 
@@ -96,8 +96,8 @@ To compare with what the skill would publish from this `wiki/` tree, run `./bin/
 
 ## Main areas
 
-- [rtl](rtl/index.md)
-- [dv](dv/index.md)
-- [fv](fv/index.md)
-- [syn](syn/index.md)
-- [flows methods phylosophy](flows-methods-phylosophy/index.md)
+- [rtl](rtl/rtl.md)
+- [dv](dv/dv.md)
+- [fv](fv/fv.md)
+- [syn](syn/syn.md)
+- [flows methods phylosophy](flows-methods-phylosophy/flows-methods-phylosophy.md)
