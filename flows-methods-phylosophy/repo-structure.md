@@ -29,6 +29,8 @@ The major source disciplines are intentionally separated:
   formal verification
 - `src/syn/`
   synthesis
+- `src/pd/`
+  physical design
 
 This separation matters because each discipline has:
 
@@ -45,6 +47,7 @@ The wiki mirrors the `src/` structure at the top level:
 - `wiki/dv/` mirrors `src/dv/`
 - `wiki/fv/` mirrors `src/fv/`
 - `wiki/syn/` mirrors `src/syn/`
+- `wiki/pd/` mirrors `src/pd/`
 
 This does not mean every wiki page must be equally detailed.
 It means every source area has an obvious specification home.
@@ -56,7 +59,7 @@ For GitHub Wiki browsing, the mirror should stay readable:
 - prefer fewer content-bearing pages over many thin generic landing pages that only restate the tree
 - rely on GitHub Wiki's default page navigation and the main overview pages
 - use extensionless wiki-internal links so pages feel like wiki pages rather than markdown files
-- publish the generated GitHub Wiki mirror on demand through `.codex/skills/update-wiki/`
+- publish the generated GitHub Wiki mirror on demand through `.codex/skills/update-wiki/` (see [codex-agent-skills](/amichai-bd/HW-OpenClaw/wiki/flows-methods-phylosophy/codex-agent-skills))
 
 ## Repository-wide method pages
 

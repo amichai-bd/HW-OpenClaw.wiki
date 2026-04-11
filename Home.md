@@ -21,6 +21,8 @@ If you are new to the repository, read these first:
 - [github-flow](/amichai-bd/HW-OpenClaw/wiki/flows-methods-phylosophy/github-flow)
 - [repo-structure](/amichai-bd/HW-OpenClaw/wiki/flows-methods-phylosophy/repo-structure)
 - [builder-methodology](/amichai-bd/HW-OpenClaw/wiki/flows-methods-phylosophy/builder-methodology)
+- [software-stack](/amichai-bd/HW-OpenClaw/wiki/flows-methods-phylosophy/software-stack)
+- [codex-agent-skills](/amichai-bd/HW-OpenClaw/wiki/flows-methods-phylosophy/codex-agent-skills) — repo-local `.codex/skills/` (wiki publish, AgentMail)
 
 For a fresh clone:
 
@@ -33,6 +35,7 @@ If you are changing code in a discipline, jump directly to:
 - [dv overview](/amichai-bd/HW-OpenClaw/wiki/dv/dv)
 - [fv overview](/amichai-bd/HW-OpenClaw/wiki/fv/fv)
 - [syn overview](/amichai-bd/HW-OpenClaw/wiki/syn/syn)
+- [pd overview](/amichai-bd/HW-OpenClaw/wiki/pd/pd)
 
 If you are looking for rules rather than structure, use:
 
@@ -40,6 +43,7 @@ If you are looking for rules rather than structure, use:
 - [dv methodology](/amichai-bd/HW-OpenClaw/wiki/flows-methods-phylosophy/dv-methodology)
 - [formal methodology](/amichai-bd/HW-OpenClaw/wiki/flows-methods-phylosophy/formal-methodology)
 - [synthesis methodology](/amichai-bd/HW-OpenClaw/wiki/flows-methods-phylosophy/synthesis-methodology)
+- [physical-design methodology](/amichai-bd/HW-OpenClaw/wiki/flows-methods-phylosophy/physical-design-methodology)
 
 ## How to use this wiki
 
@@ -84,7 +88,7 @@ The **versioned source** is this directory on `main`. The **GitHub Wiki** UI is 
 
 Prefer editing markdown here through pull requests. Edits made only in the Wiki web editor can be overwritten on the next skill-driven publish.
 
-Publishing runs by explicit agent action through `.codex/skills/update-wiki/scripts/update-wiki.py`. The compatibility wrapper `./bin/wiki-publish` delegates to the same skill script.
+Publishing runs by explicit agent action through `.codex/skills/update-wiki/scripts/update-wiki.py`. The compatibility wrapper `./bin/wiki-publish` delegates to the same skill script. See [codex-agent-skills](/amichai-bd/HW-OpenClaw/wiki/flows-methods-phylosophy/codex-agent-skills) for the full skill inventory and links to each `SKILL.md`.
 
 To **inspect the live published wiki as a git tree** (optional), from the repository root clone the wiki remote into the ignored folder `HW-OpenClaw-wiki` (see root `.gitignore`):
 
@@ -100,4 +104,5 @@ To compare with what the skill would publish from this `wiki/` tree, run `./bin/
 - [dv](/amichai-bd/HW-OpenClaw/wiki/dv/dv)
 - [fv](/amichai-bd/HW-OpenClaw/wiki/fv/fv)
 - [syn](/amichai-bd/HW-OpenClaw/wiki/syn/syn)
+- [pd](/amichai-bd/HW-OpenClaw/wiki/pd/pd)
 - [flows methods philosophy](/amichai-bd/HW-OpenClaw/wiki/flows-methods-phylosophy/flows-methods-phylosophy)
